@@ -1,7 +1,8 @@
 {
   "expo": {
     "name": "MessengerExpo",
-    "slug": "MessengerExpo",
+    "slug": "messengerexpo",
+    "owner": "aboba123123",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -20,10 +21,17 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.messengerexpo.app",
+      "versionCode": 1
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "f3230eb2-95f0-4d5b-850b-2d304ebc36ca"
+      }
     }
   }
 }
